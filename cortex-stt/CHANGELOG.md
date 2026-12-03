@@ -1,5 +1,5 @@
 ## Fixes
 
-- **deps**: replace chrono with jiff and update url to 2.5.9
+- **ci**: satisfy ShellCheck SC2336 and SC2337 on ubuntu-26.04
 
 
